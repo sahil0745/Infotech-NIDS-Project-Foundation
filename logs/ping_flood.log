@@ -1,0 +1,11 @@
+[**] [1:1000001:1] Possible ICMP Ping Flood Attack [**]
+[Classification: Attempted Denial of Service] [Priority: 2] 
+02/01-10:15:32.452012 192.168.1.5 -> 192.168.1.10
+ICMP TTL:64 TOS:0x0 ID:32145 IpLen:20 DgmLen:84
+Type:8  Code:0  ID:1234   Seq:1  ECHO
+
+[**] [1:1000001:1] Possible ICMP Ping Flood Attack [**]
+[Classification: Attempted Denial of Service] [Priority: 2] 
+02/01-10:15:32.453110 192.168.1.5 -> 192.168.1.10
+ICMP TTL:64 TOS:0x0 ID:32146 IpLen:20 DgmLen:84
+Type:8  Code:0  ID:1234   Seq:2  ECHO
